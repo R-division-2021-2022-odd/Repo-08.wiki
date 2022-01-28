@@ -1,5 +1,8 @@
 |Movement of drill bits|Indications|power supply|Sensors|Motor|Switch|
 |----------------------|-----------|------------|-------|------|------|
 |> Pulleys|Sound|Electricity|Proximity sensors|Servo motor|Limit switch|
+|![pul](https://chalkboardpublishing.com/wp-content/uploads/2020/08/fixedpulley2-142x300.jpg)|![so](https://docs.microsoft.com/en-us/windows/apps/design/style/images/header-sound.svg)|![elec](https://www.thoughtco.com/thmb/cL31vap_f0-OE5KFfZwt8JWcYXs=/768x0/filters:no_upscale():max_bytes(150000):strip_icc():format(webp)/lightbulblit-57a5bf6b5f9b58974aee831e.jpg)|![ps](https://5.imimg.com/data5/MP/XQ/MY-3289979/proximity-sensor-500x500.jpg)|![servo](https://circuitdigest.com/sites/default/files/field/image/Servo-Motor.jpg)|![limit](https://www.gmelectronic.com/data/product/480_480/pctdetail.631-520.1.jpg?ts=1505287520)|
 |> Rollers|Alaram|Generator|Inductive prox sensor|Stepper motor|Toggle switch|
+|![roll](https://www.kvrollers.com/images/printing-rubber-rollers.jpg?width=768)|![alaram](https://media.istockphoto.com/vectors/clock-alarm-icon-vector-sign-isolated-on-white-vector-id1181695663)|![generator](https://shopdelta.eu/shop_image/product/kd-146.jpg)|----|![step](https://www.ato.com/content/images/thumbs/0002451_nema-17-stepper-motor-28v-133a-18-degree-2-phase-4-wires_550.jpeg)|![toggle ](https://5.imimg.com/data5/SS/RG/AF/SELLER-6801709/toggle-switches-500x500.jpg)|
 |> Piston|Lights|Battery|
+|![piston](https://media.istockphoto.com/photos/illustration-of-piston-picture-id509555046)|![blub](https://thumbs.dreamstime.com/z/glowing-light-bulb-vector-illustration-white-photo-realistic-37184520.jpg)|![battery](https://energyeducation.ca/wiki/images/thumb/7/74/Batterydura.jpg/225px-Batterydura.jpg)|
