@@ -11,3 +11,4 @@
 |How much it could dispense the drillbits at one time?|One at a time|
 |Is it portable?|Yes it is|
 |What are the sizes of drillbits?|3mm,4mm,5mm|
+
