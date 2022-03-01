@@ -1,36 +1,11 @@
-![aishh](https://i.ibb.co/pnRvKtt/aish-circuit.png)
-aish
-
-
-![yasshh](https://i.ibb.co/PQzsCgv/yashhh-circuit.jpg)
-yashaswi
-
-![rajes](https://i.ibb.co/3sjCq7N/rajeshwari-circuit.jpg)
-rajes
-
-![final](https://i.ibb.co/pdTBRmH/final.jpg)
-final
-
-
-![gg](https://i.ibb.co/nD7T4MD/Whats-App-Image-2022-03-01-at-7-34-12-PM-1.jpg)
-
-![hhkf](https://i.ibb.co/h1g5C6X/Whats-App-Image-2022-03-01-at-7-34-12-PM-2.jpg)
-
-![gu](https://i.ibb.co/bN0RbRp/Screenshot-2022-03-01-130023.png)
-
-![fyd](https://i.ibb.co/c64kMQQ/clort.png)
+# HANDLING UNIT
+# FLOWCHART OF HANDLING UNIT:
 
 ![h](https://i.ibb.co/Tm8bjXx/aish-flow-chart.png)
+# CIRCUIT DIAGRAM OF HANDLING UNIT:
 
-![jhftl](https://i.ibb.co/yXxKfRf/lcd.png)
-
-
-![hfdert](https://i.ibb.co/wd0QhBw/Whats-App-Image-2022-03-01-at-7-34-12-PM-3.jpg)
-
-![HGYUI](https://i.ibb.co/zhSyysb/YASHHH.png)
-
-![SUB 2](https://i.ibb.co/7XKtDd9/SUB-2.png)
-
+![aishh](https://i.ibb.co/pnRvKtt/aish-circuit.png)aish
+# BILL OF MATERIALS OF HANDlING UNIT:
 |SI.NO|COMPONENT NAME|QUANTITY|AMOUNT|
 |-----|--------|--------|-----|
 |1.|DC motor|1|RS.200|
@@ -43,6 +18,12 @@ final
 |8.|Adapter|1|Rs.300|
 |9.|Led bulb|1|RS.10|
 
+# DISPENSING UNIT
+# FLOW CHART OF DISPENSING UNIT:
+![HGYUI](https://i.ibb.co/zhSyysb/YASHHH.png)
+# CIRCUIT DIAGRAM OF DISPENSING UNIT:
+![yasshh](https://i.ibb.co/PQzsCgv/yashhh-circuit.jpg)yashaswi
+# BILL OF MATERIALS OF DISPENSING UNIT:
 |SI.NO|COMPONENT NAME|QUANTITY|AMOUNT|
 |-----|--------|--------|-----|
 |1.|Helical coil|3||
@@ -52,6 +33,47 @@ final
 |5.|Bolts|8||
 |6.|Stepper motor|2||
 |7.|Nut|9||
+
+
+
+
+
+![gg](https://i.ibb.co/nD7T4MD/Whats-App-Image-2022-03-01-at-7-34-12-PM-1.jpg)
+
+![hhkf](https://i.ibb.co/h1g5C6X/Whats-App-Image-2022-03-01-at-7-34-12-PM-2.jpg)
+
+![gu](https://i.ibb.co/bN0RbRp/Screenshot-2022-03-01-130023.png)
+
+![fyd](https://i.ibb.co/c64kMQQ/clort.png)
+
+
+
+![jhftl](https://i.ibb.co/yXxKfRf/lcd.png)
+
+
+![hfdert](https://i.ibb.co/wd0QhBw/Whats-App-Image-2022-03-01-at-7-34-12-PM-3.jpg)
+
+
+
+
+
+
+
+
+
+![rajes](https://i.ibb.co/3sjCq7N/rajeshwari-circuit.jpg)
+rajes
+
+![final](https://i.ibb.co/pdTBRmH/final.jpg)
+final
+
+
+
+
+![SUB 2](https://i.ibb.co/7XKtDd9/SUB-2.png)
+
+
+
 
 
 |SI.NO|COMPONENT NAME|QUANTITY|AMOUNT|
