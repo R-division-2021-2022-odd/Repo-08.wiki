@@ -4,7 +4,7 @@
 ![h](https://i.ibb.co/Tm8bjXx/aish-flow-chart.png)
 # CIRCUIT DIAGRAM OF HANDLING UNIT:
 
-![aishh](https://i.ibb.co/pnRvKtt/aish-circuit.png)aish
+![aishh](https://i.ibb.co/pnRvKtt/aish-circuit.png)
 # BILL OF MATERIALS OF HANDlING UNIT:
 |SI.NO|COMPONENT NAME|QUANTITY|AMOUNT|
 |-----|--------|--------|-----|
@@ -22,7 +22,7 @@
 # FLOW CHART OF DISPENSING UNIT:
 ![HGYUI](https://i.ibb.co/zhSyysb/YASHHH.png)
 # CIRCUIT DIAGRAM OF DISPENSING UNIT:
-![yasshh](https://i.ibb.co/PQzsCgv/yashhh-circuit.jpg)yashaswi
+![yasshh](https://i.ibb.co/PQzsCgv/yashhh-circuit.jpg)
 # BILL OF MATERIALS OF DISPENSING UNIT:
 |SI.NO|COMPONENT NAME|QUANTITY|AMOUNT|
 |-----|--------|--------|-----|
@@ -39,7 +39,6 @@
 ![h](https://i.ibb.co/0DZTS5n/flow-finla-git.png)
 # CIRCUIT OF INDICATION UNIT:
 ![rajes](https://i.ibb.co/3sjCq7N/rajeshwari-circuit.jpg)
-rajes
 # BILL OF MATERIALS:
 |SI.NO|COMPONENT NAME|QUANTITY|AMOUNT|
 |-----|--------|--------|-----|
