@@ -34,10 +34,21 @@
 |6.|Stepper motor|2||
 |7.|Nut|9||
 
+# INDICATION UNIT
+# FLOW CHART OF INDICATION UNIT:
+# CIRCUIT OF INDICATION UNIT:
+![rajes](https://i.ibb.co/3sjCq7N/rajeshwari-circuit.jpg)
+rajes
+# BILL OF MATERIALS:
+|SI.NO|COMPONENT NAME|QUANTITY|AMOUNT|
+|-----|--------|--------|-----|
+|1.|LCD display|1||
+|2.|Buttons|3||
+|3.|Bolt(5mm)|5||
+|4.|Aluminium plate|1||
+|5.|Micro switches|3||
 
-
-
-
+# 3D MODELLING:
 ![gg](https://i.ibb.co/nD7T4MD/Whats-App-Image-2022-03-01-at-7-34-12-PM-1.jpg)
 
 ![hhkf](https://i.ibb.co/h1g5C6X/Whats-App-Image-2022-03-01-at-7-34-12-PM-2.jpg)
@@ -53,22 +64,9 @@
 
 ![hfdert](https://i.ibb.co/wd0QhBw/Whats-App-Image-2022-03-01-at-7-34-12-PM-3.jpg)
 
-
-
-
-
-
-
-
-
-![rajes](https://i.ibb.co/3sjCq7N/rajeshwari-circuit.jpg)
-rajes
-
+# FINAL CIRCUIT:
 ![final](https://i.ibb.co/pdTBRmH/final.jpg)
 final
-
-
-
 
 ![SUB 2](https://i.ibb.co/7XKtDd9/SUB-2.png)
 
@@ -76,13 +74,6 @@ final
 
 
 
-|SI.NO|COMPONENT NAME|QUANTITY|AMOUNT|
-|-----|--------|--------|-----|
-|1.|LCD display|1||
-|2.|Buttons|3||
-|3.|Bolt(5mm)|5||
-|4.|Aluminium plate|1||
-|5.|Micro switches|3||
 
 
 
