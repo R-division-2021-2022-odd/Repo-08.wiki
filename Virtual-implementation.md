@@ -26,13 +26,13 @@
 # BILL OF MATERIALS OF DISPENSING UNIT:
 |SI.NO|COMPONENT NAME|QUANTITY|AMOUNT|
 |-----|--------|--------|-----|
-|1.|Helical coil|3||
-|2.|Servo motor|3||
-|3.|Long tubes|4||
-|4.|Wood board|5||
-|5.|Bolts|8||
-|6.|Stepper motor|2||
-|7.|Nut|9||
+|1.|Helical coil|3|Rs.100|
+|2.|Servo motor|3|Rs.100|
+|3.|Long tubes|4|Rs.100|
+|4.|Wood board|5|Rs.100|
+|5.|Bolts|8|Rs.25|
+|6.|Stepper motor|2|Rs.400|
+|7.|Nut|9|Rs.25|
 
 # SUBSYSTEM 3:INDICATION UNIT
 # FLOW CHART OF INDICATION UNIT:
@@ -43,11 +43,11 @@ rajes
 # BILL OF MATERIALS:
 |SI.NO|COMPONENT NAME|QUANTITY|AMOUNT|
 |-----|--------|--------|-----|
-|1.|LCD display|1||
-|2.|Buttons|3||
-|3.|Bolt(5mm)|5||
-|4.|Aluminium plate|1||
-|5.|Micro switches|3||
+|1.|LCD display|1|Rs.200|
+|2.|Buttons|3|Rs.20|
+|3.|Bolt(5mm)|5|Rs.25|
+|4.|Aluminium plate|1|Rs.50|
+|5.|Micro switches|3|Rs.20|
 
 # 3D MODELLING:
 ## STEPPER MOTOR:
@@ -57,7 +57,7 @@ rajes
 ## TUBES:
 ![gu](https://i.ibb.co/bN0RbRp/Screenshot-2022-03-01-130023.png)
 ## OUTER PART:
-![fyd](https://i.ibb.co/c64kMQQ/clort.png)
+![ldc.nom](https://i.ibb.co/hdBRKw5/lcdddddddddddddddddddddddddddd-nom.png)
 ## LCD DISPLAY:
 ![jhftl](https://i.ibb.co/yXxKfRf/lcd.png)
 ## SERVO ATTACHED TO HELICAL COIL:
@@ -65,7 +65,31 @@ rajes
 
 # FINAL CIRCUIT:
 ![final](https://i.ibb.co/pdTBRmH/final.jpg)
-final
+# FINAL BILL OF MATERIALS:
+|SI.NO|COMPONENT NAME|QUANTITY|AMOUNT|
+|-----|--------|--------|-----|
+|1.|DC motor|1|RS.200|
+|2.|Metal rod and plate|1|Rs.200|
+|3.|IR sensor|1|Rs.100|
+|4.|Arduino|1|Rs.1400|
+|5.|Nuts and Bolts|15|Rs.50|
+|6.|Motor holder|1|RS.50|
+|7.|Wires|10m|Rs.50|
+|8.|Adapter|1|Rs.300|
+|9.|Led bulb|1|RS.10|
+|10.|Helical coil|3|Rs.100|
+|11.|Servo motor|3|Rs.100|
+|12.|Long tubes|4|Rs.100|
+|13.|Wood board|5|Rs.100|
+|14.|Bolts|8|Rs.25|
+|15.|Stepper motor|2|Rs.400|
+|16.|Nut|9|Rs.25|
+|17.|LCD display|1|Rs.200|
+|18.|Buttons|3|Rs.20|
+|19.|Bolt(5mm)|5|Rs.25|
+|20.|Aluminium plate|1|Rs.50|
+|21.|Micro switches|3|Rs.20|
+
 
 
 
