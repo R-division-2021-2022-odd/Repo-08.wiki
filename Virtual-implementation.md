@@ -1,4 +1,4 @@
-# HANDLING UNIT
+# SUBSYSTEM 1:HANDLING UNIT
 # FLOWCHART OF HANDLING UNIT:
 
 ![h](https://i.ibb.co/Tm8bjXx/aish-flow-chart.png)
@@ -18,7 +18,7 @@
 |8.|Adapter|1|Rs.300|
 |9.|Led bulb|1|RS.10|
 
-# DISPENSING UNIT
+# SUBSYSTEM 2: DISPENSING UNIT
 # FLOW CHART OF DISPENSING UNIT:
 ![HGYUI](https://i.ibb.co/zhSyysb/YASHHH.png)
 # CIRCUIT DIAGRAM OF DISPENSING UNIT:
@@ -34,8 +34,9 @@
 |6.|Stepper motor|2||
 |7.|Nut|9||
 
-# INDICATION UNIT
+# SUBSYSTEM 3:INDICATION UNIT
 # FLOW CHART OF INDICATION UNIT:
+![h](https://i.ibb.co/0DZTS5n/flow-finla-git.png)
 # CIRCUIT OF INDICATION UNIT:
 ![rajes](https://i.ibb.co/3sjCq7N/rajeshwari-circuit.jpg)
 rajes
@@ -49,26 +50,24 @@ rajes
 |5.|Micro switches|3||
 
 # 3D MODELLING:
+## STEPPER MOTOR:
 ![gg](https://i.ibb.co/nD7T4MD/Whats-App-Image-2022-03-01-at-7-34-12-PM-1.jpg)
-
+## SERVO MOTOR:
 ![hhkf](https://i.ibb.co/h1g5C6X/Whats-App-Image-2022-03-01-at-7-34-12-PM-2.jpg)
-
+## TUBES:
 ![gu](https://i.ibb.co/bN0RbRp/Screenshot-2022-03-01-130023.png)
-
+## OUTER PART:
 ![fyd](https://i.ibb.co/c64kMQQ/clort.png)
-
-
-
+## LCD DISPLAY:
 ![jhftl](https://i.ibb.co/yXxKfRf/lcd.png)
-
-
+## SERVO ATTACHED TO HELICAL COIL:
 ![hfdert](https://i.ibb.co/wd0QhBw/Whats-App-Image-2022-03-01-at-7-34-12-PM-3.jpg)
 
 # FINAL CIRCUIT:
 ![final](https://i.ibb.co/pdTBRmH/final.jpg)
 final
 
-![SUB 2](https://i.ibb.co/7XKtDd9/SUB-2.png)
+
 
 
 
