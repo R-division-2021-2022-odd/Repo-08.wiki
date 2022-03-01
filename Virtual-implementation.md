@@ -31,6 +31,43 @@ final
 
 ![SUB 2](https://i.ibb.co/7XKtDd9/SUB-2.png)
 
+|SI.NO|COMPONENT NAME|QUANTITY|AMOUNT|
+|-----|--------|--------|-----|
+|1.|DC motor|1|RS.200|
+|2.|Metal rod and plate|1|Rs.200|
+|3.|IR sensor|1|Rs.100|
+|4.|Arduino|1|Rs.1400|
+|5.|Nuts and Bolts|15|Rs.50|
+|6.|Motor holder|1|RS.50|
+|7.|Wires|10m|Rs.50|
+|8.|Adapter|1|Rs.300|
+|9.|Led bulb|1|RS.10|
+
+|SI.NO|COMPONENT NAME|QUANTITY|AMOUNT|
+|-----|--------|--------|-----|
+|1.|Helical coil|3||
+|2.|Servo motor|3||
+|3.|Long tubes|4||
+|4.|Wood board|5||
+|5.|Bolts|8||
+|6.|Stepper motor|2||
+|7.|Nut|9||
+
+
+|SI.NO|COMPONENT NAME|QUANTITY|AMOUNT|
+|-----|--------|--------|-----|
+|1.|LCD display|1||
+|2.|Buttons|3||
+|3.|Bolt(5mm)|5||
+|4.|Aluminium plate|1||
+|5.|Micro switches|3||
+
+
+
+
+
+
+
 
 
 
