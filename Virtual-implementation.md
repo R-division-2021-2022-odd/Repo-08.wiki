@@ -54,13 +54,15 @@
 ## SERVO MOTOR:
 ![serv](https://i.ibb.co/CvTPTWv/stteper.png)
 ## TUBES:
-
+![vert](https://i.ibb.co/9H2rq9Z/vert.png)
 ## OUTER PART:
-![ldc.nom](https://i.ibb.co/hdBRKw5/lcdddddddddddddddddddddddddddd-nom.png)
+![ou](https://i.ibb.co/BGz5tGZ/outer.png)
 ## LCD DISPLAY:
-![jhftl](https://i.ibb.co/yXxKfRf/lcd.png)
-## SERVO ATTACHED TO HELICAL COIL:
-![hfdert](https://i.ibb.co/wd0QhBw/Whats-App-Image-2022-03-01-at-7-34-12-PM-3.jpg)
+![lc](https://i.ibb.co/mJGpNY0/lc.png)
+## PULLEY:
+![pu](https://i.ibb.co/7CkJHRM/pulley.png)
+## COMPARTMENTS:
+![hj](https://i.ibb.co/HVCPzXb/compartmentsss.png)
 
 # FINAL CIRCUIT:
 ![final](https://i.ibb.co/pdTBRmH/final.jpg)
@@ -88,6 +90,13 @@
 |19.|Bolt(5mm)|5|Rs.25|
 |20.|Aluminium plate|1|Rs.50|
 |21.|Micro switches|3|Rs.20|
+
+## FINAL ASSEMBLY:
+![jj](https://i.ibb.co/SxctJWM/pulley-vertical.png)
+## SERVO ATTACHED TO HELICAL COIL:
+![hfdert](https://i.ibb.co/wd0QhBw/Whats-App-Image-2022-03-01-at-7-34-12-PM-3.jpg)
+## 
+![go](https://i.ibb.co/ssHR7Lw/fiiii.png)
 
 
 
