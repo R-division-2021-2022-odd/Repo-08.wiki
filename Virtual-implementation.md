@@ -50,11 +50,11 @@
 
 # 3D MODELLING:
 ## STEPPER MOTOR:
-![gg](https://i.ibb.co/nD7T4MD/Whats-App-Image-2022-03-01-at-7-34-12-PM-1.jpg)
+![stepper](https://i.ibb.co/jkSDdCm/servoo.png)
 ## SERVO MOTOR:
-![hhkf](https://i.ibb.co/h1g5C6X/Whats-App-Image-2022-03-01-at-7-34-12-PM-2.jpg)
+![serv](https://i.ibb.co/CvTPTWv/stteper.png)
 ## TUBES:
-![gu](https://i.ibb.co/bN0RbRp/Screenshot-2022-03-01-130023.png)
+
 ## OUTER PART:
 ![ldc.nom](https://i.ibb.co/hdBRKw5/lcdddddddddddddddddddddddddddd-nom.png)
 ## LCD DISPLAY:
